@@ -1,0 +1,2 @@
+# No specific dependencies needed for this basic example
+# Python standard library is sufficient
